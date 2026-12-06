@@ -115,8 +115,7 @@ When a task moves, Relay saves the affected column order in a database transacti
 ## Development Checks
 
 ```bash
-npm test
-npm run build
+bash start.sh
 ```
 
 To run the integration suite, start the API against a test database and run `node tests/integration.js`. The suite creates test accounts and a workspace. It covers authorization, task moves, checklists, comments, socket events, and analytics.
